@@ -1,4 +1,4 @@
-#vogliamo realizzare un'app che consente 
+#vogliamo realizzare un'app web che consente 
 #di trasferire file da una macchina all'altra,
 #sia in rete locale che in internet
 from flask import Flask, request, render_template, jsonify, send_from_directory
